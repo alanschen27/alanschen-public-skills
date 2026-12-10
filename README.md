@@ -4,6 +4,12 @@ A collection of open-source agent skills designed to work across AI coding agent
 
 ## Skills
 
+### [`anti-slop-engineering`](./anti-slop-engineering/SKILL.md)
+Enforces deterministic, low-slop agentic engineering practices combining **Forward Pressure** (plan-before-build, visual alignment, effort-asymmetry discipline) and **Back Pressure** (Trust Pyramid, corrections-as-code, codebase gardening, no rationalization comments, evidence-based verification, and localized feature maps).
+
+- [SKILL.md](./anti-slop-engineering/SKILL.md) — Core principles, Forward/Back Pressure rules, hardening procedure, and cited sources
+- [references/guardrail-recipes.md](./anti-slop-engineering/references/guardrail-recipes.md) — Recipes for turning prose rules into types, linters, boundary checks, tests, feature flags, evals, and feature maps
+
 ### [`tactile-studio`](./tactile-studio/SKILL.md)
 Enforces the **Tactile Studio** UI design system across **Web**, **iOS (SwiftUI)**, and **Android (Jetpack Compose)** — featuring warm paper-linen light surfaces, midnight-slate dark surfaces, crisp `2px` structural borders, hard zero-blur 3D keycap bottom ledges with physical press depression, vibrant jewel-tone semantic accents, and snappy spring micro-interactions.
 
