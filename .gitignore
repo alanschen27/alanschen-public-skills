@@ -1,0 +1,19 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local eval artifacts, screenshots, and outputs
+**/evals/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets & environment
+.env
+.env.*
