@@ -1,4 +1,4 @@
-# public-skills
+# alanschen-public-skills
 
 A collection of open-source agent skills designed to work across AI coding agents (Antigravity, Claude Code, Codex, etc.).
 
@@ -17,10 +17,10 @@ Enforces the **Tactile Studio** UI design system across **Web**, **iOS (SwiftUI)
 Clone this repository and symlink (or copy) any skill folder into your agent's skills directory:
 
 ```bash
-git clone https://github.com/alanschen27/public-skills.git
+git clone https://github.com/alanschen27/alanschen-public-skills.git
 
 # Example: Antigravity / Gemini
-ln -s "$(pwd)/public-skills/tactile-studio" ~/.gemini/config/skills/tactile-studio
+ln -s "$(pwd)/alanschen-public-skills/tactile-studio" ~/.gemini/config/skills/tactile-studio
 ```
 
 ## License

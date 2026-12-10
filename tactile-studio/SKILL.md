@@ -83,6 +83,18 @@ Every color accent has **three paired tokens**: base face, darker 3D `-ledge`, a
 - **Rose**: `#e11d48` (ledge `#be123c`)
 - **Violet**: `#7c3aed` (ledge `#5b21b6`)
 
+### Example Color Palettes (Theme Presets)
+Always keep the canonical Warm Paper (`#faf8f4`) and Midnight Slate (`#12151f`) surfaces intact. To give an app a distinct domain personality, swap the primary `--accent` and CTA `--success` triads using these curated presets (full CSS overrides in [references/palettes.md](references/palettes.md)):
+
+| Preset | Best For | Primary `--accent` (Light / Dark) | Accent Ledge | Secondary / CTA (Light / Dark) | CTA Ledge |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Stationery Indigo** *(Default)* | IDEs, dev tools, general apps | `#4f46e5` / `#818cf8` | `#3730a3` / `#4f46e5` | `#0d9488` / `#14b8a6` (Teal) | `#0f766e` |
+| **Botanical Matcha** | Study labs, notes, knowledge bases | `#0d9488` / `#14b8a6` | `#0f766e` | `#d97706` / `#f59e0b` (Amber) | `#b45309` |
+| **Terracotta Studio** | Habit trackers, momentum, streaks | `#ea580c` / `#fb923c` | `#c2410c` | `#0d9488` / `#14b8a6` (Teal) | `#0f766e` |
+| **Violet Press** | Design tools, creative & media apps | `#7c3aed` / `#a78bfa` | `#5b21b6` / `#7c3aed` | `#e11d48` / `#fb7185` (Rose) | `#be123c` |
+
+*Rule:* Use **Stationery Indigo** unless the user requests a different mood or domain theme. Every custom accent MUST define all three paired tokens (`base`, darker `ledge`, translucent `soft`) for both light and dark modes.
+
 ---
 
 ## 3. Geometry, Elevation & Component Grammar
@@ -134,6 +146,7 @@ Every color accent has **three paired tokens**: base face, darker 3D `-ledge`, a
 
 For copy-pasteable starter implementations, see:
 - [Web Tokens & Primitives](references/web-tokens.css)
+- [Example Color Palettes](references/palettes.md)
 - [iOS SwiftUI Guide](references/ios-swiftui.md)
 - [Android Jetpack Compose Guide](references/android-compose.md)
 
