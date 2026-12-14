@@ -18,6 +18,11 @@ Enforces the **Tactile Studio** UI design system across **Web**, **iOS (SwiftUI)
 - [references/ios-swiftui.md](./tactile-studio/references/ios-swiftui.md) — SwiftUI implementation tokens and button styles
 - [references/android-compose.md](./tactile-studio/references/android-compose.md) — Jetpack Compose tokens and modifiers
 
+### [`ide-plugin-preferences`](./ide-plugin-preferences/SKILL.md)
+Opinionated guidelines for building and reviewing IDE/agent plugins (Antigravity plugins, MCP servers, MCP Apps, side-pane UIs, skills, rules, hooks). Every guideline is tagged as **`plugin-best-practices`**, **`personal-preference`**, or **`antipatterns`**.
+
+- [SKILL.md](./ide-plugin-preferences/SKILL.md) — Tag definitions, precedence, tagged guidelines by area, and maintenance procedure
+
 ## Installation
 
 Clone this repository and symlink (or copy) any skill folder into your agent's skills directory:

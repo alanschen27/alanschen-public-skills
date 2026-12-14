@@ -1,14 +1,9 @@
 ---
 name: anti-slop-engineering
 description: >-
-  Enforces deterministic, low-slop agentic engineering practices combining
-  Forward Pressure (plan-before-build, visual alignment, effort-asymmetry
-  discipline) and Back Pressure (Trust Pyramid, corrections-as-code, codebase
-  gardening, no rationalization comments, evidence-based verification, and
-  localized feature maps). Use when designing code changes, planning non-trivial
-  features, auditing or hardening a repository for AI agents, converting
-  recurring agent mistakes into lint/type/test guardrails, or reviewing and
-  delivering agent-written code.
+  Enforce low-slop engineering when designing/planning non-trivial changes,
+  hardening or auditing repos, turning recurring mistakes into checks, or
+  delivering and reviewing agent-written code.
 ---
 
 # Anti-Slop Engineering
@@ -27,7 +22,7 @@ Optimize for **outcomes over output**, **understanding over speed**, **improving
 For non-trivial changes, price the cost of changing your mind upfront. Draft a concise, human-verifiable spec or plan (goals, invariants, non-goals, verification strategy) and align before writing implementation code. Keep decisions close to the code.
 
 ### 2. Align Visually
-When work touches UI, user flows, or state transitions, align visually—using live previews, screenshots, or compact state/flow diagrams—so both human and agent verify the same concrete behavior instead of debating prose.
+When work touches UI, user flows, or state transitions, align visually—using live previews, screenshots, or compact state/flow diagrams—so both human and agent verify the same concrete behavior instead of debating prose. For UI/UX design or redesigns, invoke the `show-and-tell` skill to embed an interactive inline HTML mockup built from real repository assets before editing UI code or filing tickets.
 
 ## Back Pressure: The Trust Pyramid (Push Constraints Down)
 
